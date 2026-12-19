@@ -1,13 +1,13 @@
 import './home.css';
 import { createAvatar } from '@dicebear/core';
-import { avataaars } from '@dicebear/collection';
+import * as avataaars from "@dicebear/avataaars";
 import { Link } from 'react-router-dom';
 import { Card, Header } from '../../components';
 
 const exampleAvatar = createAvatar(avataaars, {
     seed: 'marina', accessoriesProbability: 0, facialHairProbability: 0,
     backgroundColor: ['c0aede']
-}).toDataUriSync();
+}).toDataUri();
 
 export function Home() {
     return (

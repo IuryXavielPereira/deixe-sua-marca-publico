@@ -32,7 +32,7 @@ export const AvaatarConstants = {
     facialHair: {
         name: "facialHair",
         nameToshow: "Barba",
-        values: ["beardLight","beardMagestic","beardMedium","moustacheFancy","moustacheMagnum"],
+        values: ["beardLight","beardMajestic","beardMedium","moustacheFancy","moustacheMagnum"],
         valuesToShow: ["Barba curta", "Barba cheia", "Barba média", "Bigode estilizado", "Bigode grosso"]
     },
 

@@ -1,6 +1,6 @@
 import "./create.css";
 import { createAvatar } from "@dicebear/core";
-import { avataaars } from "@dicebear/collection";
+import * as avataaars from "@dicebear/avataaars";
 import { Header, Select, SelectColor, Card, InputText } from '../../components';
 import { useState, useMemo, useCallback } from 'react';
 import { AvaatarConstants, CardConstants } from "../../utils";
@@ -27,7 +27,7 @@ export function Create() {
         });
 
         return {
-            avatar: generatedAvatar.toDataUriSync(),
+            avatar: generatedAvatar.toDataUri(),
             avatarColors: generatedAvatar.toJson().extra
         };
     }, [avatarSeed, avatarSettings, previewOption]);
