@@ -1,0 +1,90 @@
+.color-control {
+    min-inline-size: 0;
+    border: 1px solid #d9cde0;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.color-summary {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 10px;
+    min-block-size: 48px;
+    padding: 10px 12px;
+    border-radius: 11px;
+    list-style: none;
+    cursor: pointer;
+}
+
+.color-summary::-webkit-details-marker {
+    display: none;
+}
+
+.color-summary:hover,
+.color-control[open] .color-summary {
+    background: #f5eef7;
+}
+
+.color-current {
+    inline-size: 21px;
+    block-size: 21px;
+    border: 1px solid #2e1a2e55;
+    border-radius: 6px;
+}
+
+.color-label {
+    font-size: 0.875rem;
+    font-weight: 650;
+    line-height: 1.3;
+}
+
+.color-value {
+    color: #68536e;
+    font-size: 0.72rem;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+}
+
+.color-chevron {
+    inline-size: 7px;
+    block-size: 7px;
+    margin-inline: 2px;
+    border: solid #725b7a;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+}
+
+.color-control[open] .color-chevron {
+    transform: translateY(2px) rotate(225deg);
+}
+
+.color-control-panel {
+    display: grid;
+    gap: 12px;
+    padding: 12px;
+    border-top: 1px solid #e3dae8;
+}
+
+.color-control .color-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.color-control .color-box {
+    inline-size: 28px;
+    block-size: 28px;
+    border: 1px solid #737373;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.color-control .color-box[aria-pressed="true"] {
+    box-shadow: 0 0 0 2px #fff, 0 0 0 3px #5b3775;
+}
+
+.color-control .react-colorful {
+    inline-size: 100%;
+    block-size: 124px;
+}

@@ -1,0 +1,71 @@
+.card-box {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    width: 100%;
+    min-width: 0;
+    padding: clamp(8px, 1.5vw, 13px);
+    border-radius: 19px;
+    background-image: linear-gradient(150deg, #ffffff45, transparent 52%, #24133122);
+    box-shadow: 0 8px 18px #2e1a2e18, inset 0 0 0 1px #ffffff59;
+    color: #2e1a2e;
+}
+
+.card-name,
+.card-message-box {
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid #25143333;
+    border-radius: 9px;
+    background: #fffdf7;
+    overflow-wrap: anywhere;
+}
+
+.card-name {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 750;
+    line-height: 1.25;
+}
+
+.card-image-box {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #25143345;
+    border-radius: 10px;
+    background: #f1e6fa;
+}
+
+.card-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.card-message-box {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-block-size: 68px;
+}
+
+.card-message {
+    margin: 0;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    white-space: pre-wrap;
+}
+
+.card-placeholder {
+    color: #6a5a71;
+}
+
+.card-date {
+    align-self: end;
+    margin-top: auto;
+    color: #64576a;
+    font-size: 0.7rem;
+    font-variant-numeric: tabular-nums;
+}

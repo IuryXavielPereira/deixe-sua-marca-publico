@@ -1,0 +1,17 @@
+.header {
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    background-color: var(--var-header-color);
+    padding: 0 50px;
+}
+
+.header-title{
+    font-size: 50px;
+    color: var(--var-text-color);
+    font-family: var(--var-cursive-font);
+}
